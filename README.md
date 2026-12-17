@@ -21,8 +21,8 @@
 		<td>9331</td>
 		<td>9336</td>
 		<td>9344</td>
-		<td>9348</td>
-		<td>+ 4</td>
+		<td>9349</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Factory.Outlets</td>
@@ -32,8 +32,8 @@
 		<td>8415</td>
 		<td>8419</td>
 		<td>8426</td>
-		<td>8430</td>
-		<td>+ 4</td>
+		<td>8431</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Fundamental.Outfit.Expansion</td>
@@ -43,8 +43,8 @@
 		<td>9939</td>
 		<td>9946</td>
 		<td>9954</td>
-		<td>9958</td>
-		<td>+ 4</td>
+		<td>9959</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Fundamental.Outfit.Expansion.Alien</td>
@@ -54,8 +54,8 @@
 		<td>228</td>
 		<td>233</td>
 		<td>241</td>
-		<td>245</td>
-		<td>+ 4</td>
+		<td>246</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Jaws</td>
@@ -65,8 +65,8 @@
 		<td>8135</td>
 		<td>8139</td>
 		<td>8145</td>
-		<td>8149</td>
-		<td>+ 4</td>
+		<td>8150</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Korunak.Defense.Drones</td>
@@ -76,8 +76,8 @@
 		<td>8451</td>
 		<td>8457</td>
 		<td>8465</td>
-		<td>8469</td>
-		<td>+ 4</td>
+		<td>8470</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Laser.Sight</td>
@@ -98,8 +98,8 @@
 		<td>9258</td>
 		<td>9265</td>
 		<td>9273</td>
-		<td>9277</td>
-		<td>+ 4</td>
+		<td>9278</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Sheragi.Rebirth.Redux</td>
@@ -120,8 +120,8 @@
 		<td>8321</td>
 		<td>8326</td>
 		<td>8334</td>
-		<td>8338</td>
-		<td>+ 4</td>
+		<td>8339</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Zone.of.Control</td>
@@ -131,8 +131,8 @@
 		<td>8092</td>
 		<td>8096</td>
 		<td>8102</td>
-		<td>8106</td>
-		<td>+ 4</td>
+		<td>8107</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>zzzZapping.Tweaks</td>
@@ -153,8 +153,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>70569</td>
-		<td>36</td>
+		<td>70578</td>
+		<td>45</td>
 	</tr>
 </table>
 </sub></sup>
@@ -179,8 +179,8 @@
 		<td>9939</td>
 		<td>9946</td>
 		<td>9954</td>
-		<td>9958</td>
-		<td>+ 4</td>
+		<td>9959</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Bunsen.Burner</td>
@@ -190,8 +190,8 @@
 		<td>9331</td>
 		<td>9336</td>
 		<td>9344</td>
-		<td>9348</td>
-		<td>+ 4</td>
+		<td>9349</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Louise.Conglomerate.Shipyards</td>
@@ -201,8 +201,8 @@
 		<td>9258</td>
 		<td>9265</td>
 		<td>9273</td>
-		<td>9277</td>
-		<td>+ 4</td>
+		<td>9278</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Korunak.Defense.Drones</td>
@@ -212,8 +212,8 @@
 		<td>8451</td>
 		<td>8457</td>
 		<td>8465</td>
-		<td>8469</td>
-		<td>+ 4</td>
+		<td>8470</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Factory.Outlets</td>
@@ -223,8 +223,8 @@
 		<td>8415</td>
 		<td>8419</td>
 		<td>8426</td>
-		<td>8430</td>
-		<td>+ 4</td>
+		<td>8431</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Solar.Sails</td>
@@ -234,8 +234,8 @@
 		<td>8321</td>
 		<td>8326</td>
 		<td>8334</td>
-		<td>8338</td>
-		<td>+ 4</td>
+		<td>8339</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Jaws</td>
@@ -245,8 +245,8 @@
 		<td>8135</td>
 		<td>8139</td>
 		<td>8145</td>
-		<td>8149</td>
-		<td>+ 4</td>
+		<td>8150</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Zone.of.Control</td>
@@ -256,8 +256,8 @@
 		<td>8092</td>
 		<td>8096</td>
 		<td>8102</td>
-		<td>8106</td>
-		<td>+ 4</td>
+		<td>8107</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Fundamental.Outfit.Expansion.Alien</td>
@@ -267,8 +267,8 @@
 		<td>228</td>
 		<td>233</td>
 		<td>241</td>
-		<td>245</td>
-		<td>+ 4</td>
+		<td>246</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>Sheragi.Rebirth.Redux</td>
@@ -311,8 +311,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>70569</td>
-		<td>36</td>
+		<td>70578</td>
+		<td>45</td>
 	</tr>
 </table>
 </sub></sup>
