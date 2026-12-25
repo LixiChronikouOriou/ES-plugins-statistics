@@ -21,8 +21,8 @@
 		<td>9394</td>
 		<td>9401</td>
 		<td>9409</td>
-		<td>9414</td>
-		<td>+ 5</td>
+		<td>9417</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Factory.Outlets</td>
@@ -32,8 +32,8 @@
 		<td>8474</td>
 		<td>8481</td>
 		<td>8490</td>
-		<td>8495</td>
-		<td>+ 5</td>
+		<td>8498</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Fundamental.Outfit.Expansion</td>
@@ -43,8 +43,8 @@
 		<td>10013</td>
 		<td>10022</td>
 		<td>10035</td>
-		<td>10041</td>
-		<td>+ 6</td>
+		<td>10044</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>Fundamental.Outfit.Expansion.Alien</td>
@@ -54,8 +54,8 @@
 		<td>294</td>
 		<td>302</td>
 		<td>314</td>
-		<td>319</td>
-		<td>+ 5</td>
+		<td>323</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>Jaws</td>
@@ -65,8 +65,8 @@
 		<td>8191</td>
 		<td>8197</td>
 		<td>8205</td>
-		<td>8209</td>
-		<td>+ 4</td>
+		<td>8212</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>Korunak.Defense.Drones</td>
@@ -76,8 +76,8 @@
 		<td>8517</td>
 		<td>8523</td>
 		<td>8534</td>
-		<td>8539</td>
-		<td>+ 5</td>
+		<td>8542</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Laser.Sight</td>
@@ -87,8 +87,8 @@
 		<td>47</td>
 		<td>47</td>
 		<td>47</td>
-		<td>47</td>
-		<td></td>
+		<td>48</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td>Louise.Conglomerate.Shipyards</td>
@@ -98,8 +98,8 @@
 		<td>9332</td>
 		<td>9340</td>
 		<td>9350</td>
-		<td>9356</td>
-		<td>+ 6</td>
+		<td>9359</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>Sheragi.Rebirth.Redux</td>
@@ -120,8 +120,8 @@
 		<td>8381</td>
 		<td>8387</td>
 		<td>8396</td>
-		<td>8401</td>
-		<td>+ 5</td>
+		<td>8404</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Zone.of.Control</td>
@@ -131,8 +131,8 @@
 		<td>8150</td>
 		<td>8157</td>
 		<td>8165</td>
-		<td>8170</td>
-		<td>+ 5</td>
+		<td>8173</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>zzzZapping.Tweaks</td>
@@ -142,8 +142,8 @@
 		<td>64</td>
 		<td>64</td>
 		<td>64</td>
-		<td>64</td>
-		<td></td>
+		<td>65</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -153,8 +153,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>71194</td>
-		<td>46</td>
+		<td>71224</td>
+		<td>76</td>
 	</tr>
 </table>
 </sub></sup>
@@ -179,8 +179,8 @@
 		<td>10013</td>
 		<td>10022</td>
 		<td>10035</td>
-		<td>10041</td>
-		<td>+ 6</td>
+		<td>10044</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>Bunsen.Burner</td>
@@ -190,8 +190,8 @@
 		<td>9394</td>
 		<td>9401</td>
 		<td>9409</td>
-		<td>9414</td>
-		<td>+ 5</td>
+		<td>9417</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Louise.Conglomerate.Shipyards</td>
@@ -201,8 +201,8 @@
 		<td>9332</td>
 		<td>9340</td>
 		<td>9350</td>
-		<td>9356</td>
-		<td>+ 6</td>
+		<td>9359</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>Korunak.Defense.Drones</td>
@@ -212,8 +212,8 @@
 		<td>8517</td>
 		<td>8523</td>
 		<td>8534</td>
-		<td>8539</td>
-		<td>+ 5</td>
+		<td>8542</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Factory.Outlets</td>
@@ -223,8 +223,8 @@
 		<td>8474</td>
 		<td>8481</td>
 		<td>8490</td>
-		<td>8495</td>
-		<td>+ 5</td>
+		<td>8498</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Solar.Sails</td>
@@ -234,8 +234,8 @@
 		<td>8381</td>
 		<td>8387</td>
 		<td>8396</td>
-		<td>8401</td>
-		<td>+ 5</td>
+		<td>8404</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Jaws</td>
@@ -245,8 +245,8 @@
 		<td>8191</td>
 		<td>8197</td>
 		<td>8205</td>
-		<td>8209</td>
-		<td>+ 4</td>
+		<td>8212</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>Zone.of.Control</td>
@@ -256,8 +256,8 @@
 		<td>8150</td>
 		<td>8157</td>
 		<td>8165</td>
-		<td>8170</td>
-		<td>+ 5</td>
+		<td>8173</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>Fundamental.Outfit.Expansion.Alien</td>
@@ -267,8 +267,8 @@
 		<td>294</td>
 		<td>302</td>
 		<td>314</td>
-		<td>319</td>
-		<td>+ 5</td>
+		<td>323</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>Sheragi.Rebirth.Redux</td>
@@ -289,8 +289,8 @@
 		<td>64</td>
 		<td>64</td>
 		<td>64</td>
-		<td>64</td>
-		<td></td>
+		<td>65</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td>Laser.Sight</td>
@@ -300,8 +300,8 @@
 		<td>47</td>
 		<td>47</td>
 		<td>47</td>
-		<td>47</td>
-		<td></td>
+		<td>48</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -311,8 +311,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>71194</td>
-		<td>46</td>
+		<td>71224</td>
+		<td>76</td>
 	</tr>
 </table>
 </sub></sup>
@@ -320,8 +320,6 @@
 <table>
 	<tr>
 		<td> </td>
-		<td>2026-12-14</td>
-		<td>2026-12-15</td>
 		<td>2026-12-16</td>
 		<td>2026-12-17</td>
 		<td>2026-12-18</td>
@@ -329,11 +327,11 @@
 		<td>2026-12-20</td>
 		<td>2026-12-21</td>
 		<td>2026-12-22</td>
+		<td>2026-12-23</td>
+		<td>2026-12-24</td>
 	</tr>
 	<tr>
 		<td>page views</td>
-		<td>13</td>
-		<td>8</td>
 		<td>7</td>
 		<td>1</td>
 		<td>4</td>
@@ -341,11 +339,11 @@
 		<td>10</td>
 		<td>6</td>
 		<td>6</td>
+		<td>8</td>
+		<td>25</td>
 	</tr>
 	<tr>
 		<td>unique visitors</td>
-		<td>8</td>
-		<td>6</td>
 		<td>5</td>
 		<td>1</td>
 		<td>4</td>
@@ -353,6 +351,8 @@
 		<td>7</td>
 		<td>5</td>
 		<td>3</td>
+		<td>5</td>
+		<td>6</td>
 	</tr>
 </table>
 <br>
@@ -366,8 +366,8 @@
 	</tr>
 	<tr>
 		<td>2025-10-13</td>
-		<td>8930</td>
-		<td>2672</td>
+		<td>8963</td>
+		<td>2683</td>
 		<td>195</td>
 		<td>45</td>
 	</tr>
@@ -380,8 +380,8 @@
 	</tr>
 	<tr>
 		<td>438</td>
-		<td>20.39</td>
-		<td>6.10</td>
+		<td>20.46</td>
+		<td>6.13</td>
 		<td></td>
 		<td></td>
 	</tr>
