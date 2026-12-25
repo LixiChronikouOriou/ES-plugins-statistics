@@ -1,13 +1,13 @@
 # DOWNLOADS FOR EACH RELEASE:
-v2.0.2-Korunak.Defense.Drones | downloads: 201
+v2.0.2-Korunak.Defense.Drones | downloads: 203
 v2.0.1-Korunak.Defense.Drones | downloads: 9
 v2.0.0-Korunak.Defense.Drones | downloads: 3
-v1.5.0-Bunsen.Burner | downloads: 202
-v3.2.0-Louise.Conglomerate.Shipyards | downloads: 246
-v2.2.0-Solar.Sails | downloads: 213
-v2.0.2-Fundamental.Outfit.Expansion | downloads: 471
+v1.5.0-Bunsen.Burner | downloads: 203
+v3.2.0-Louise.Conglomerate.Shipyards | downloads: 250
+v2.2.0-Solar.Sails | downloads: 215
+v2.0.2-Fundamental.Outfit.Expansion | downloads: 472
 v1.0.2-zzzZapping.Tweaks | downloads: 42
-v1.0.1-Fundamental.Outfit.Expansion.Alien | downloads: 297
+v1.0.1-Fundamental.Outfit.Expansion.Alien | downloads: 298
 v3.1.3-Louise.Conglomerate.Shipyards | downloads: 254
 v2.0.1-Fundamental.Outfit.Expansion | downloads: 53
 v1.0.1-zzzZapping.Tweaks | downloads: 9
@@ -15,7 +15,7 @@ v1.0.1-Laser.Sight | downloads: 38
 v2.0.0-Fundamental.Outfit.Expansion | downloads: 67
 v1.4.7-Bunsen.Burner | downloads: 260
 v1.4.6-Bunsen.Burner | downloads: 4
-v1.3.5-Factory.Outlets | downloads: 454
+v1.3.5-Factory.Outlets | downloads: 455
 v1.0.0-zzzZapping.Tweaks | downloads: 14
 v1.0.0-Laser.Sight | downloads: 10
 v1.0.0-Fundamental.Outfit.Expansion.Alien | downloads: 29
@@ -33,7 +33,7 @@ v3.1.0-Louise.Conglomerate.Shipyards | downloads: 962
 v1.4.2-Bunsen.Burner | downloads: 1641
 v1.2.0-Korunak.Defense.Drones | downloads: 3157
 v2.1.3-Solar.Sails | downloads: 3149
-v1.1.4-Zone.of.Control | downloads: 3313
+v1.1.4-Zone.of.Control | downloads: 3314
 v1.4.1-Bunsen.Burner | downloads: 129
 v1.1.3-Zone.of.Control | downloads: 23
 v1.4.0-Bunsen.Burner | downloads: 142
@@ -51,7 +51,7 @@ v1.2.0-Factory.Outlets | downloads: 410
 v2.1.1-Solar.Sails | downloads: 201
 v1.1.1-Factory.Outlets | downloads: 47
 v1.6.0-Fundamental.Outfit.Expansion | downloads: 2172
-v1.2.3-Jaws | downloads: 8106
+v1.2.3-Jaws | downloads: 8108
 v1.1.0-Zone.of.Control | downloads: 2332
 v1.1.0-Factory.Outlets | downloads: 943
 v1.5.1-Fundamental.Outfit.Expansion | downloads: 87
@@ -99,19 +99,19 @@ v1.0.0-Louise.Conglomerate.Shipyards | downloads: 20
 
 
 # NUMBER OF RELEASES: 98
-# TOTAL DOWNLOADS: 71251
+# TOTAL DOWNLOADS: 71266
 
 
 # TOTAL DOWNLOAD NUMBER FOR EACH PLUGIN:
-Bunsen.Burner 9420
-Factory.Outlets 8501
-Fundamental.Outfit.Expansion 10047
-Fundamental.Outfit.Expansion.Alien 326
-Jaws 8215
-Korunak.Defense.Drones 8545
+Bunsen.Burner 9421
+Factory.Outlets 8502
+Fundamental.Outfit.Expansion 10048
+Fundamental.Outfit.Expansion.Alien 327
+Jaws 8217
+Korunak.Defense.Drones 8547
 Laser.Sight 48
-Louise.Conglomerate.Shipyards 9362
+Louise.Conglomerate.Shipyards 9366
 Sheragi.Rebirth.Redux 139
-Solar.Sails 8407
-Zone.of.Control 8176
+Solar.Sails 8409
+Zone.of.Control 8177
 zzzZapping.Tweaks 65
